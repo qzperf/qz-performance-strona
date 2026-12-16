@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, Brain, CircleDot, Compass, Dumbbell, Mountain, Orbit, Sailboat, Scale, UserRound } from "lucide-react";
+import { ArrowUpRight, Brain, CircleDot, Compass, Dumbbell, Mountain, Orbit, Sailboat, Scale } from "lucide-react";
 import { getSettings } from "@/lib/store";
 import styles from "./about.module.css";
 
@@ -13,9 +13,9 @@ const experience = [
 ];
 
 const pillars = [
-  { title: "Zrozumienie", Icon: Brain, text: "Chcę, żebyś rozumiał/a, po co coś robisz. Wiedza pomaga podejmować własne, świadome decyzje." },
-  { title: "Równowaga", Icon: Scale, text: "Sport i dbanie o siebie mają pasować do Twojego życia. Jest w nim miejsce na wysiłek i na odpoczynek." },
-  { title: "Działanie", Icon: Compass, text: "Liczy się kierunek i regularność. Małe kroki są dobrym początkiem pracy nad sprawnością." },
+  { title: "Zrozumienie", Icon: Brain, text: "Łączę naukę z praktyką" },
+  { title: "Równowaga", Icon: Scale, text: "Trenuję z głową" },
+  { title: "Działanie", Icon: Compass, text: "Daję konkretne wskazówki" },
 ];
 
 const sports = [
@@ -33,7 +33,7 @@ export default async function About() {
     <article className={`container ${styles.page}`}>
       <header className={styles.hero}>
         <div className={styles.portrait}>
-          {portrait ? <img src={portrait} alt="Mateusz" /> : <UserRound size={60} strokeWidth={1} aria-hidden="true" />}
+          <img src={portrait || "/images/mateusz-portret.jpg"} alt="Portret Mateusza" />
         </div>
         <div className={styles.bio}>
           <h1>Cześć, jestem <em>Mateusz!</em></h1>
