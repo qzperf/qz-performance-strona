@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, Brain, CircleDot, Compass, Dumbbell, Mountain, Orbit, Sailboat, Scale } from "lucide-react";
+import { ArrowUpRight, Brain, CircleDot, Compass, Dumbbell, Flag, Footprints, Mountain, Orbit, Sailboat, Scale, Volleyball } from "lucide-react";
 import { getSettings } from "@/lib/store";
 import styles from "./about.module.css";
 
@@ -20,9 +20,12 @@ const pillars = [
 
 const sports = [
   { key: "koszykowka", title: "Koszykówka", Icon: Orbit },
+  { key: "trening-silowy", title: "Trening siłowy", Icon: Dumbbell },
+  { key: "biegi", title: "Biegi", Icon: Footprints },
+  { key: "golf", title: "Golf", Icon: Flag },
   { key: "windsurfing", title: "Windsurfing", Icon: Sailboat },
   { key: "snowboard", title: "Snowboard", Icon: Mountain },
-  { key: "trening-silowy", title: "Trening siłowy", Icon: Dumbbell },
+  { key: "siatkowka", title: "Siatkówka", Icon: Volleyball },
   { key: "tenis", title: "Tenis", Icon: CircleDot },
 ];
 
