@@ -20,6 +20,16 @@
 }
 
 @media (min-width: 641px) {
+  .header nav > :global(.header-cta) {
+    font-size: 15px;
+    gap: 5px;
+  }
+
+  .header nav > :global(.header-cta) svg {
+    width: 16px;
+    height: 16px;
+  }
+
   .header:global(.site-header) nav > a:not(:global(.button)),
   .header:global(.site-header) :global(.nav-trigger) {
     font-size: 15px;
